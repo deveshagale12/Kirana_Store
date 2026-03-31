@@ -1,5 +1,4 @@
-package com.example.Kirana_Store;
-
+package com.kirana_store;
 
 import jakarta.persistence.*;
 import java.time.LocalDate;

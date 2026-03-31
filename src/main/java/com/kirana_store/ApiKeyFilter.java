@@ -1,4 +1,4 @@
-package com.example.Kirana_Store;
+package com.kirana_store;
 
 import jakarta.servlet.FilterChain;
 import jakarta.servlet.ServletException;

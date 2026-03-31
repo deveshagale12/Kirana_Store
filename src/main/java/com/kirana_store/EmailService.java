@@ -1,6 +1,5 @@
 
-package com.example.Kirana_Store;
-
+package com.kirana_store;
 
 import org.springframework.mail.SimpleMailMessage;
 import org.springframework.mail.javamail.JavaMailSender;

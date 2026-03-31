@@ -1,5 +1,4 @@
-package com.example.Kirana_Store;
-
+package com.kirana_store;
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;

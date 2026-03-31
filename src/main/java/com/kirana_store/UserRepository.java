@@ -1,6 +1,5 @@
 
-package com.example.Kirana_Store;
-
+package com.kirana_store;
 import org.springframework.data.jpa.repository.JpaRepository;
 import java.util.Optional;
 

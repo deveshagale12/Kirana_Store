@@ -1,5 +1,4 @@
-package com.example.Kirana_Store;
-
+package com.kirana_store;
 import io.jsonwebtoken.Jwts;
 import io.jsonwebtoken.SignatureAlgorithm;
 import io.jsonwebtoken.security.Keys;
